@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BRASS — Послуги</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong>BRASS</strong>
+      <nav><a href="#list">Послуги</a><a href="#about">Про демо</a></nav>
+      <button class="cta" onclick="mine()">Мої записи</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="copy">
+          <small>Київ　 /　 Барбершоп</small>
+          <h1>Стрижка<br />з характером</h1>
+          <p>
+            Щодня з 10:00 до 20:00<br />Стрижки, гоління та догляд за бородою.
+          </p>
+          <button class="cta" onclick="book(0)">Вибрати час　↗</button>
+        </div>
+        <img src="0.jpg" alt="Інтер’єр барбершопу" />
+      </section>
+      <section class="services" id="list">
+        <img src="1.jpg" alt="Робота майстра" />
+        <div>
+          <h2>Послуги</h2>
+          <div id="services"></div>
+        </div>
+      </section>
+    </main>
+    <footer id="about">
+      <b>BRASS　/　Демо</b>
+      <p>Дані зберігаються у вашому браузері. Реальні записи не проводяться.</p>
+      <a href="#">Нагору ↑</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <div class="row">
+        <h2 id="title"></h2>
+        <button
+          aria-label="Закрити"
+          class="close"
+          onclick="this.closest('dialog').close()"
+        >
+          ×
+        </button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>
